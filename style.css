@@ -52,7 +52,7 @@ ul{
 /* header start */
 header{
   height: 100vh;
-  background-image: url(img/home_bg-small.webp);
+  background-image: url(home_bg-small.webp);
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -178,7 +178,7 @@ header *{
   display: flex;
   justify-content: center;
   /* align-items: center; */
-  background: url(img/offer-background.jpg) center center/ cover fixed;
+  background: url(offer-background.jpg) center center/ cover fixed;
 
 }
 #offers h2{
